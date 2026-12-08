@@ -20,7 +20,7 @@ jobs:
       - uses: extractions/setup-just@53165ef7e734c5c07cb06b3c8e7b647c5aa16db3 #v4
         with:
           just-version: "1.58"
-      - uses: dprint/check@371a959e3c77f34a76a03d2c50df2e3f2302d016 #v2.6
+      - uses: dprint/check@84bad67496489d795764b52b60d0667746b2961f #v2.7
       - run: |
           uv sync --all-extras --all-groups --all-packages --frozen
           uv run ruff check
