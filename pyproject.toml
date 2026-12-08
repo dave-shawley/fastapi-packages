@@ -18,8 +18,8 @@ otel = [
 
 [dependency-groups]
 dev = [
-  "coverage~=7.17",
-  "httpx2~=2.16",
+  "coverage~=7.18",
+  "httpx2~=2.18",
   "pre-commit~=4.6",
   "pyrefly~=1.5",
   "pytest~=9.2",
